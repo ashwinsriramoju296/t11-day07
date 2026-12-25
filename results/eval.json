@@ -1,0 +1,17 @@
+{
+  "dataset": "databricks/databricks-dolly-15k (summarization subset)",
+  "split": "test",
+  "n": 96,
+  "metric": "ROUGE-L F1 between predicted and reference summary (token level)",
+  "baseline": {
+    "model": "t5-small (pretrained, zero-shot)",
+    "rougeL_f1": 0.342284,
+    "wall_time_sec": 275.54
+  },
+  "tuned": {
+    "model": "t5-small + LoRA (this run)",
+    "rougeL_f1": 0.36369,
+    "wall_time_sec": 235.78
+  },
+  "delta": 0.021406
+}
