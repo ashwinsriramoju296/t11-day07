@@ -1,8 +1,1 @@
-[
-  {
-    "input": "summarize: Eupithecia spinibarbata is a moth in the family Geometridae. It is found in India (Darjeeling).\n\nThe wingspan is about 19 mm. The forewings are pale whitish grey.",
-    "reference": "The Eupithecia spinibarbata is a moth in the family Geometridae. It is found in India (Darjeeling).\n\nThe wingspan is about 19 mm. The forewings are pale whitish grey.",
-    "baseline_pred": "Eupithecia spinibarbata is a moth in the family Geometridae. the wingspan is about 19 mm.",
-    "tuned_pred": "Eupithecia spinibarbata is a moth in the family Geometridae. It is found in India (Darjeeling). The wingspan is about 19 mm. The forewings are pale whitish grey."
-  }
-]
+PLACEHOLDER
