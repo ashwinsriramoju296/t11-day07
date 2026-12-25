@@ -1,1 +1,14 @@
-PLACEHOLDER
+[
+  {
+    "input": "summarize: Eupithecia spinibarbata is a moth in the family Geometridae. It is found in India (Darjeeling).\n\nThe wingspan is about 19 mm. The forewings are pale whitish grey.",
+    "reference": "The Eupithecia spinibarbata is a moth in the family Geometridae. It is found in India (Darjeeling).\n\nThe wingspan is about 19 mm. The forewings are pale whitish grey.",
+    "baseline_pred": "Eupithecia spinibarbata is a moth in the family Geometridae. the wingspan is about 19 mm.",
+    "tuned_pred": "Eupithecia spinibarbata is a moth in the family Geometridae. It is found in India (Darjeeling). The wingspan is about 19 mm. The forewings are pale whitish grey."
+  },
+  {
+    "input": "summarize: Naruto is a Japanese manga series written and illustrated by Masashi Kishimoto. It tells the story of Naruto Uzumaki, a young ninja who seeks recognition from his peers and dreams of becoming the Hokage, the leader of his village. The story is told in two parts--the first set in Naruto's p",
+    "reference": "The main character of Naruto is Naruto Uzumaki, a shinobi of the Hidden Leaf Village. His dream in life is to become the Hokage, the strongest ninja in his village. However, he never achieves this, and dies in his battle again Pain, the leader of the Akatsuki, after attempting to avenge his mentor's death. He is then revived by Obito Uchiha using the rinnegan's powers, which can trade the user's life for another's. Naruto then returns to Pain and uses his infamous talk-no-jutsu to convince Pain to stop being evil, which succeeds.",
+    "baseline_pred": "the manga series is based on two one-shot manga by Kishimoto. it tells the story of Naruto Uzumaki, a young ninja who dreams of becoming the Hokage.",
+    "tuned_pred": "Naruto is a Japanese manga series written and illustrated by Masashi Kishimoto. It tells the story of Naruto Uzumaki, a young ninja who seeks recognition from his peers and dreams of becoming the Hokage, the leader of his village. The story is"
+  }
+]
