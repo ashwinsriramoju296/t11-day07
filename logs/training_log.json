@@ -1,1 +1,1 @@
-{"base_model":"t5-small","method":"LoRA (peft) r=8 alpha=16 dropout=0.05 targets q,v","epochs":2,"batch_size":4,"learning_rate":0.0003,"train_rows":764,"steps":382,"total_time_sec":983.0,"final_loss":2.523002,"log":[{"step":1,"epoch":1,"loss":2.745733},{"step":2,"epoch":1,"loss":2.2438},{"step":382,"epoch":2,"loss":2.523002}]
+PASTE_SAMPLED
