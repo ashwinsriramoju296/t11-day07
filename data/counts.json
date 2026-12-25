@@ -1,0 +1,14 @@
+{
+  "dataset": "databricks/databricks-dolly-15k",
+  "license": "CC BY-SA 3.0",
+  "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+  "category_filter": "summarization",
+  "raw_category_rows": 1188,
+  "cleaned_rows": 955,
+  "deduped": true,
+  "split_seed": 42,
+  "split_ratios": "0.8/0.1/0.1",
+  "train": 764,
+  "val": 95,
+  "test": 96
+}
